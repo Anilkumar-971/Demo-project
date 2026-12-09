@@ -4,7 +4,7 @@ pipeline {
 
     environment {
 
-        IMAGE_NAME = "anilkumar971/demo-project/flask-app"
+        IMAGE_NAME = "anilkumar971/demo-project"
 
         TAG = "${BUILD_NUMBER}"
 
